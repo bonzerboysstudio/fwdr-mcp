@@ -1,2 +1,7 @@
 # Grok
-Native end-user connector and skill installation support has not been verified. Developers can consult https://fwdr.link/docs for the REST API and use the public MCP endpoint in compatible agent runtimes. No official Grok integration is claimed.
+
+Grok supports custom remote MCP connectors. Visit https://grok.com/connectors, choose New Connector, then Custom. Enter https://fwdr.link/mcp and complete authentication if prompted. Start with a read-only balance query. FWDR-specific interoperability and catalogue listing have not yet been verified.
+
+Official instructions: https://docs.x.ai/grok/connectors
+
+Developers can also use Grok remote MCP tools: https://docs.x.ai/developers/tools/remote-mcp. Check current client authentication support and pricing before use.
