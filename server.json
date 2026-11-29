@@ -2,12 +2,12 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "link.fwdr/mcp",
   "title": "FWDR",
-  "description": "Programmable short links, QR codes, private forwarding and analytics for AI agents.",
+  "description": "URL shortener for AI agents. Create one-time links, wait for opens, and retarget QR codes and NFC.",
   "repository": {
     "url": "https://github.com/bonzerboysstudio/fwdr-mcp",
     "source": "github"
   },
-  "version": "1.0.0",
+  "version": "1.0.1",
   "remotes": [
     {
       "type": "streamable-http",
