@@ -13,5 +13,12 @@
       "type": "streamable-http",
       "url": "https://fwdr.link/mcp"
     }
+  ],
+  "websiteUrl": "https://fwdr.link",
+  "icons": [
+    {
+      "src": "https://fwdr.link/static/icon.svg",
+      "mimeType": "image/svg+xml"
+    }
   ]
 }
